@@ -86,13 +86,11 @@ export default function Watch({ showGoLive, setShowGoLive }: WatchProps) {
   // Related = everyone except the current stream
   const relatedStreams = streams.filter((s) => s.playbackUrl !== playbackUrl);
 
-  const handleRelatedClick = (stream: Stream) => {
-    if (!stream.playbackUrl) {
-      toast.error("This stream cannot be played right now.");
-    }
-    // VideoCard's onClick already calls navigate(), nothing extra needed
-  };
-
+  const _handleRelatedClick = (stream: Stream) => {
+  if (!stream.playbackUrl) {
+    toast.error("This stream cannot be played right now.");
+  }
+};
   return (
     <div className="watch-page">
       <Navbar onGoLive={() => setShowGoLive(true)} />

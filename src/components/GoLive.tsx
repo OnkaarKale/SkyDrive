@@ -6,7 +6,7 @@ import "./styles/GoLive.css";
 
 function GoLive({ onClose }: { onClose: () => void }) {
   const navigate = useNavigate();
-  const auth = useAuth();
+  //const auth = useAuth();
 
   const [username, setUsername] = useState("");
   const [title, setTitle] = useState("");
